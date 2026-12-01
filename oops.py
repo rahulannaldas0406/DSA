@@ -63,15 +63,70 @@ print(rev_arr+arr)'''
 
 #Find the lowest frequency character in a string
 
-s="hello World"
+# s="hello World"
 
-char_count={}
+# char_count={}
 
-for char in s:
-    if char not in char_count:
-        char_count[char]=1
-    else:
-        char_count[char]+=1
+# for char in s:
+#     if char not in char_count:
+#         char_count[char]=1
+#     else:
+#         char_count[char]+=1
 
-min_count=min(char_count,key=char_count.get)
-print(min_count)
+# min_count=min(char_count,key=char_count.get)
+# print(min_count)
+
+# Method Overriding
+
+'''class Parent:
+    def show(self):
+        print("Parent")
+
+class Child(Parent):
+    def show(self):
+        # super().show()
+        print("Child")
+
+obj = Child()
+obj.show()'''
+
+
+
+
+# class Parent:
+#     def show(self):
+#         print("Parent")
+
+# class Child(Parent):
+#     pass
+
+# obj = Child()
+# obj.show()
+
+# class Student:
+#     college = "SMEC"
+
+#     def __init__(self, name):
+#         self.name = name
+
+# s1 = Student("Alex")
+# s2 = Student("John")
+
+# Student.college = "JNTU"
+
+# print(s1.college)
+# print(s2.college)
+
+# from abc import ABC, abstractmethod
+
+class Vehicle:
+    # @abstractmethod
+    def start(self):
+        pass
+
+class Car(Vehicle):
+    def start(self):
+        print("Car started")
+
+obj = Car()
+obj.start()

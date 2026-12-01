@@ -109,7 +109,9 @@ while current:
 
     return slow '''
 
-'''class ListNode:
+#10->20->20->10
+'''
+class ListNode:
     def __init__(self, val=0, next=None):
         self.val = val
         self.next = next

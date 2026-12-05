@@ -102,4 +102,4 @@ num="1234567890"
 for i in value:
     if i in num:
         print(i,end=" ")'''
-    
+

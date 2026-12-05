@@ -267,12 +267,14 @@ def checkPrime(a):
     return sumN
 
 print(checkPrime(13))'''
-from typing import Counter
-arr=[1,2,1,2,2,1,1,3]
+# from typing import Counter
+# arr=[1,2,1,2,2,1,1,3]
 
-counter=Counter(arr)
+# counter=Counter(arr)
 
-s=set()
+# s=set()
 
-for i in counter.values():
-    print(i)
+# for i in counter.values():
+#     print(i)
+
+
